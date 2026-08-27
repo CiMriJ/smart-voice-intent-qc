@@ -1,0 +1,146 @@
+{
+  "dataset": {
+    "train": 733,
+    "valid": 92,
+    "test": 95,
+    "labels": [
+      "contact_call",
+      "course_query",
+      "device_control",
+      "music_control",
+      "navigation_query",
+      "repair_report",
+      "schedule_query",
+      "weather_query"
+    ]
+  },
+  "validation": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_label": [
+      {
+        "label": "contact_call",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "label": "course_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      {
+        "label": "device_control",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 14
+      },
+      {
+        "label": "music_control",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "label": "navigation_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "label": "repair_report",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 16
+      },
+      {
+        "label": "schedule_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "label": "weather_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      }
+    ]
+  },
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_label": [
+      {
+        "label": "contact_call",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      {
+        "label": "course_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      {
+        "label": "device_control",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 14
+      },
+      {
+        "label": "music_control",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      {
+        "label": "navigation_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "label": "repair_report",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 16
+      },
+      {
+        "label": "schedule_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "label": "weather_query",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 13
+      }
+    ]
+  },
+  "model": {
+    "type": "character n-gram multinomial naive bayes",
+    "max_features": 3200,
+    "alpha": 0.7
+  }
+}

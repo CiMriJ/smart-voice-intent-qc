@@ -1,0 +1,69 @@
+{
+  "before": {
+    "row_count": 1444,
+    "valid_intents": [
+      "contact_call",
+      "course_query",
+      "device_control",
+      "music_control",
+      "navigation_query",
+      "repair_report",
+      "schedule_query",
+      "weather_query"
+    ],
+    "label_distribution": {
+      "course_query": 181,
+      "repair_report": 181,
+      "navigation_query": 180,
+      "device_control": 180,
+      "schedule_query": 180,
+      "weather_query": 180,
+      "contact_call": 180,
+      "music_control": 180,
+      "": 1,
+      "music": 1
+    },
+    "imbalance_ratio": 1.006,
+    "issues": {
+      "duplicate_text_rows": 521,
+      "missing_text_rows": 1,
+      "missing_intent_rows": 1,
+      "unknown_intent_rows": 1,
+      "too_short_rows": 0
+    },
+    "quality_score": 42
+  },
+  "after": {
+    "row_count": 920,
+    "valid_intents": [
+      "contact_call",
+      "course_query",
+      "device_control",
+      "music_control",
+      "navigation_query",
+      "repair_report",
+      "schedule_query",
+      "weather_query"
+    ],
+    "label_distribution": {
+      "repair_report": 156,
+      "device_control": 138,
+      "weather_query": 122,
+      "course_query": 119,
+      "contact_call": 113,
+      "navigation_query": 109,
+      "schedule_query": 109,
+      "music_control": 54
+    },
+    "imbalance_ratio": 2.889,
+    "issues": {
+      "duplicate_text_rows": 0,
+      "missing_text_rows": 0,
+      "missing_intent_rows": 0,
+      "unknown_intent_rows": 0,
+      "too_short_rows": 0
+    },
+    "quality_score": 92
+  },
+  "removed_rows": 524
+}
