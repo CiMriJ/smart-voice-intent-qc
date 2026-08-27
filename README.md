@@ -13,7 +13,7 @@
 ## 快速开始
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -e .
 python scripts/run_pipeline.py
 ```
 
@@ -21,12 +21,6 @@ python scripts/run_pipeline.py
 
 ```bash
 python -m voice_intent_qc.cli predict "宿舍A的空调坏了需要报修"
-```
-
-如果直接从仓库根目录运行模块命令，请先设置：
-
-```bash
-set PYTHONPATH=src
 ```
 
 ## 项目结构
@@ -53,4 +47,4 @@ smart-voice-intent-qc/
 - 意图识别测试集：Accuracy 1.0000，Macro-F1 1.0000。
 - 单条预测示例可抽取意图、置信度和关键槽位，例如 `宿舍A的空调坏了需要报修` -> `repair_report`。
 
-> 说明：仓库内数据为可复现的模拟样例数据，重点展示 NLP 数据处理、模型训练与质检流程。
+> 说明：仓库内数据为可复现的模拟样例数据，分类指标偏高主要因为样例语料按明确意图模板构造；项目重点展示 NLP 数据处理、模型训练、错误排查与质检流程。真实落地时应替换为真实 ASR 日志并补充混淆样本。
